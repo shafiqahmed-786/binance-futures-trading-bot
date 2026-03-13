@@ -1,0 +1,5 @@
+2026-03-13 18:40:15,400 | INFO | Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-13 18:40:16,607 | ERROR | Market order failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-13 18:40:16,607 | ERROR | APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-13 18:40:23,157 | INFO | Placing LIMIT order: BTCUSDT SELL 0.001 @ 100000.0
+2026-03-13 18:40:24,088 | INFO | Order response: {'orderId': 12788265224, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ5214ba4f814b5e850c488f', 'price': '100000.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773407422907}
